@@ -38,9 +38,9 @@ dev = [
     # Official SDK types the adapter conformance corpus is built from and
     # rehydrated with (sdks/parity/adapters/versions.json records the same pins).
     "openai==2.54.0",
-    "anthropic==2.8.0",
+    "anthropic==2.17.0",
     "google-genai==2.33.0",
-    "ollama==0.6.3",
+    "ollama==0.6.5",
     "langchain-core==1.7.7",
     "llama-index-llms-openai>=0.4; python_version >= '3.11'",
 ]
